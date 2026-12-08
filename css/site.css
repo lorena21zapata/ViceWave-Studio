@@ -1,3 +1,62 @@
 :root {
     
+:root {
+  --bg: #FBF3EC;
+  --surface: #FFFAF6;
+  --tint: #F2E6E9;
+  --text: #27192C;
+  --muted: #604D61;
+  --line: #DECBD4;
+  --control: #9B7C94;
+  --accent: #922055;
+  --mint: #165E59;
+  --action-bg: #922055;
+  --action-text: #FFF9F5;
+  --focus: #6D1769;
+  --invalid: #A32044;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #150F20;
+    --surface: #21172C;
+    --tint: #1C1427;
+    --text: #FFF2EA;
+    --muted: #D5C4D5;
+    --line: #45334D;
+    --control: #917C97;
+    --accent: #FFABD0;
+    --mint: #8AECE3;
+    --action-bg: #FFABD0;
+    --action-text: #311629;
+    --focus: #8AECE3;
+    --invalid: #FF9BA7;
+  }
+}
+
+
+/* Títulos */
+h1, h2, h3, h4 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+}
+
+/* Fragmento destacado del titular */
+em {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-weight: normal;
+}
+
+/* Párrafos y controles */
+body,
+input,
+textarea,
+select,
+button {
+  font-family: system-ui, sans-serif;
+  font-size: 16px;
+}
+
+
 }
